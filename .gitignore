@@ -1,0 +1,13 @@
+*solution*
+*Solution*
+
+.DS_Store
+Thumbs.db
+
+node_modules/
+
+.vscode/
+.idea/
+
+*.log
+

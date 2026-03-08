@@ -1,0 +1,2 @@
+Learning Unix Command Line
+This is important for CS students

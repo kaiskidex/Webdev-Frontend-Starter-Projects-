@@ -1,0 +1,4 @@
+ERROR: file not found
+INFO: program started
+WARNING: low memory
+ERROR: invalid input
